@@ -1,0 +1,38 @@
+[state]
+SET_FLEET A 0 0 0 2
+SET_FLEET B 0 0 0 1
+[state]
+
+[playerA]
+PLACE_SHIP 1 0 E 0 DES
+PLACE_SHIP 7 5 N 1 DES
+[playerA]
+
+[playerB]
+PLACE_SHIP 12 8 W 0 DES
+[playerB]
+
+[state]
+PRINT 0
+[state]
+
+[playerA]
+SHOOT 12 2
+[playerA]
+
+[state]
+PRINT 0
+[state]
+
+[playerB]
+SHOOT 1 0
+[playerB]
+
+[state]
+PRINT 0
+[state]
+
+[playerA]
+SHOOT 12 7
+[playerA]
+
